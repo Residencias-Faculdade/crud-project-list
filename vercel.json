@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npx ng build --configuration production --output-hashing=none",
+  "outputDirectory": "dist/mfe-project-list/browser",
+  "installCommand": "npm install",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
