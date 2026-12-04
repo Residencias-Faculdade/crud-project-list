@@ -8,10 +8,12 @@
 
     <label for="Projetos">Projetos</label>
     <input type="text" id="Projetos" name="Projetos" placeholder="Nome do Projeto"
-        [(ngModel)]="bindingDadosProjeto.nome">
+        [ngModel]="bindingDadosProjeto.nome"
+        (ngModelChange)="bindingDadosProjeto.nome = $event; salvarRascunho()">
 
     <label for="Ambiente">Ambiente</label>
-    <select id="ambiente" name="Ambiente" [(ngModel)]="bindingDadosProjeto.ambiente">
+    <select id="ambiente" name="Ambiente" [ngModel]="bindingDadosProjeto.ambiente"
+        (ngModelChange)="bindingDadosProjeto.ambiente = $event; salvarRascunho()">
         <option value="dev" selected>Dev</option>
         <option value="prod">Prod</option>
     </select>
